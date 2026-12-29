@@ -647,7 +647,7 @@
     number.replaceChildren(main);
     if (rest.length) {
       const more = document.createElement('span');
-      more.setAttribute('data-vk-more', ''); // keeps its leading space (white-space: pre) even where X lays the count out as flex
+      more.setAttribute('data-vk-more', '');
       unfitted.add(cell);
       for (const part of rest) {
         const item = document.createElement('span');
